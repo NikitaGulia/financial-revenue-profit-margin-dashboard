@@ -1,2 +1,22 @@
-# financial-revenue-profit-margin-dashboard
-Power BI portfolio starter for Financial Revenue &amp; Profit Margin KPI Dashboard using synthetic training examples
+# Financial Revenue & Profit Margin KPI Dashboard
+
+Interactive financial case study covering fictional monthly department revenue, expense, profit and budget comparisons. All values are invented for learning; this is not company financial reporting or investment advice.
+
+## Open and run
+- [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=financial-revenue-profit-margin-dashboard).
+- Local preview: clone the repo, run `python -m http.server 8000`, then open `http://localhost:8000/dashboard/`. Internet is needed for the shared dashboard engine and Chart.js.
+- For Power BI, import `data/sample.csv`, add measures from `dax/measures.dax` and follow `docs/DATA_MODEL.md`.
+
+## Dashboard & KPIs
+Department and account filters update revenue, gross profit, profit margin and budget variance. Charts compare revenue across departments and months; the table shows the selected sample records.
+
+## Data model
+The CSV grain is one month × department × account. Add a unique month/date dimension and account and department dimensions. Relate each dimension one-to-many to the finance fact with single-direction filters. Keep actuals and budget at the same grain before comparing them.
+
+## Sample findings
+Use the dashboard to inspect the fictional sample. Any differences are intentionally illustrative and should not be read as real company performance or a forecast. Measures use aggregated values; margin is weighted as total profit divided by total revenue.
+
+## Files
+`data/sample.csv`, `dashboard/`, `dax/measures.dax`, `docs/DATA_MODEL.md`, `screenshots/`.
+
+**Author:** Nikita Gulia · **License:** portfolio/educational sample.
