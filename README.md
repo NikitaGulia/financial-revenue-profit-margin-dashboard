@@ -7,7 +7,7 @@ Interactive financial case study covering fictional monthly department revenue, 
 ## Open and run
 - [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=financial-revenue-profit-margin-dashboard).
 - Local preview: clone the repo, run `python -m http.server 8000`, then open `http://localhost:8000/dashboard/`. Internet is needed for the shared dashboard engine and Chart.js.
-- For Power BI, import `data/sample.csv`, add measures from `dax/measures.dax` and follow `docs/DATA_MODEL.md`.
+- For Power BI, import `data/sample.csv`, rename its table to `Finance`, add measures from `dax/measures.dax` and follow `docs/DATA_MODEL.md`.
 
 ## Dashboard & KPIs
 Department and account filters update revenue, gross profit, profit margin and budget variance. Charts compare revenue across departments and months; the table shows the selected sample records.
