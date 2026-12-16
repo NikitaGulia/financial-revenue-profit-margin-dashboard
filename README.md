@@ -2,6 +2,8 @@
 
 Interactive financial case study covering fictional monthly department revenue, expense, profit and budget comparisons. All values are invented for learning; this is not company financial reporting or investment advice.
 
+![Financial KPI dashboard overview](screenshots/dashboard-overview.png)
+
 ## Open and run
 - [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=financial-revenue-profit-margin-dashboard).
 - Local preview: clone the repo, run `python -m http.server 8000`, then open `http://localhost:8000/dashboard/`. Internet is needed for the shared dashboard engine and Chart.js.
@@ -15,6 +17,8 @@ The CSV grain is one month × department × account. Add a unique month/date dim
 
 ## Sample findings
 Use the dashboard to inspect the fictional sample. Any differences are intentionally illustrative and should not be read as real company performance or a forecast. Measures use aggregated values; margin is weighted as total profit divided by total revenue.
+
+The 18 sample rows sum to ₹68,53,000 revenue, ₹22,66,000 profit, 33.1% weighted margin and ₹1,43,000 positive budget variance. Sales is the largest department in this sample. All values are synthetic.
 
 ## Files
 `data/sample.csv`, `dashboard/`, `dax/measures.dax`, `docs/DATA_MODEL.md`, `screenshots/`.
